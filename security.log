@@ -1,0 +1,5 @@
+{"level":"info","message":"Security Lab running on http://localhost:3000"}
+{"level":"warn","message":"ALERT: XSS attempt detected: <script>alert('XSS Test');</script>"}
+{"level":"warn","message":"ALERT: XSS attempt detected: <script>alert('XSS Test');</script>"}
+{"level":"info","message":"SUCCESS: Secure user created for test@example.com"}
+{"level":"error","message":"Invalid email attempt: not-an-email"}
